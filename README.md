@@ -1,4 +1,4 @@
-# Halo, saya Krisna Adi Guanwan S 👋
+# Halo, saya Krisna Adi Gunawan S 👋
 
 **Full-Stack Software Developer** yang berdomisili di Bandung, Indonesia — berfokus membangun aplikasi web, REST API, serta sistem informasi bisnis internal (HRIS, presensi, payroll, dan dashboard pelaporan).
 
